@@ -56,7 +56,7 @@ Galeria wyświetla wszystkie zdjęcia z folderu `src/assets` (format png, jpg, j
 
 Pozostałe strony wyświetlają po jednym zdjęciu na sekcję.
 
-### Przykład
+#### Przykład
 
 Chcę zmienić fotkę w tle sekcji "nasza przestrzeń" na stronie głównej.
 
